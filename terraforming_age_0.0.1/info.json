@@ -1,0 +1,10 @@
+{
+  "name": "terraforming_age",
+  "version": "0.0.1",
+  "title": "Age of Terraforming",
+  "author": "Happy1speed",
+  "homepage": "",
+  "description": "New utilities for terraforming and general nature decoration",
+  "factorio_version": "2.0",
+  "dependencies": ["space-age >= 1.0.0"]
+}
